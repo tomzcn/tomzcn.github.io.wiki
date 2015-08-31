@@ -5,6 +5,7 @@ Welcome to the tomzcn.github.io wiki!
 - snownlp python中文分词
 - gollum 基于git的wiki
 - hexo nodejs的blog
+- https://github.com/creationix/nvm 用来安装nodejs
 
 ### 新闻
 
