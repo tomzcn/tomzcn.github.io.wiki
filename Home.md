@@ -6,7 +6,7 @@ Welcome to the tomzcn.github.io wiki!
 - gollum 基于git的wiki
 - hexo nodejs的blog
 - https://github.com/creationix/nvm 用来安装nodejs
-
+- 第三方评论系统 Disqus 国内的话还是建议用多说。
 ### 新闻
 
 - 为知笔记支持移动端md编辑。
