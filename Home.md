@@ -10,6 +10,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://github.com/leanote/leanote 知识管理和blog
 - syncthing 一个bitsync替代
 - yomail 将邮箱用做即时通讯
+- http://www.state-machine.com/qp/index.php 状态机操作系统 你能运行在裸硬件上
 
 ## 文章
 
