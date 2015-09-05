@@ -11,6 +11,10 @@ Welcome to the tomzcn.github.io wiki!
 - syncthing 一个bitsync替代
 - yomail 将邮箱用做即时通讯
 
+## 文章
+
+- http://www.williamlong.info/archives/4346.html http传输的加密
+
 ### 新闻
 
 - 为知笔记支持移动端md编辑。
