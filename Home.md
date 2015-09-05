@@ -9,6 +9,7 @@ Welcome to the tomzcn.github.io wiki!
 - 第三方评论系统 Disqus 国内的话还是建议用多说。
 - https://github.com/leanote/leanote 知识管理和blog
 - syncthing 一个bitsync替代
+- yomail 将邮箱用做即时通讯
 
 ### 新闻
 
