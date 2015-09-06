@@ -11,6 +11,8 @@ Welcome to the tomzcn.github.io wiki!
 - syncthing 一个bitsync替代
 - yomail 将邮箱用做即时通讯
 - http://www.state-machine.com/qp/index.php 状态机操作系统 你能运行在裸硬件上
+- chattingcat 付费获得英国为母语的人的文章修改。
+- 美科科技的mcookie 能和乐高连接的马达和传感器，可以和arduino联合编程。
 
 ## 文章
 
@@ -19,4 +21,5 @@ Welcome to the tomzcn.github.io wiki!
 ### 新闻
 
 - 为知笔记支持移动端md编辑。
+- jquery和dojo基金会合并
 
