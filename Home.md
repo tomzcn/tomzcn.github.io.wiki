@@ -15,6 +15,7 @@ Welcome to the tomzcn.github.io wiki!
 - 美科科技的mcookie 能和乐高连接的马达和传感器，可以和arduino联合编程。
 - threejs js上的三维程序
 - https://github.com/zoofIO/flexx 用python和html来编写桌面程序。
+- https://github.com/alda-lang/alda 音乐编程语言
 
 ## 文章
 
