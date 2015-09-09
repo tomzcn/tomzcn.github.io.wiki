@@ -17,7 +17,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://github.com/zoofIO/flexx 用python和html来编写桌面程序。
 - https://github.com/alda-lang/alda 音乐编程语言
 - https://www.youtube.com/audiolibrary/music 免费音效库
-
+- http://blog.leapoahead.com/2015/09/06/understanding-jwt/ 一种新的单点登录的方法
 
 ## 文章
 
