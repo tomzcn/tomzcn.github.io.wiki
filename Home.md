@@ -37,4 +37,5 @@ Welcome to the tomzcn.github.io wiki!
 
 - 为知笔记支持移动端md编辑。
 - jquery和dojo基金会合并
+- 美国远程办公人数占职工总数48%。
 
