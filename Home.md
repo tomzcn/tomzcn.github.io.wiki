@@ -19,7 +19,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://www.youtube.com/audiolibrary/music 免费音效库
 - http://blog.leapoahead.com/2015/09/06/understanding-jwt/ 一种新的单点登录的方法
 - 帐王 会计服务，会计外包。
-
+- opencom.cn 付少量费用，定制app，提供各种付费插件。
 ## 在线工具
 - http://sketchboard.io/ 在线无限大的白板，有脑图、uml等功能。
 
