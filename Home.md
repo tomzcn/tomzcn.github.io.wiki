@@ -23,6 +23,7 @@ Welcome to the tomzcn.github.io wiki!
 - carbonite 在线备份的领先者。
 - metakit 多种数据库，在一个文本文件中。
 - phaser.io js 2d game engine. is good.
+- 湛庐 一个经管出版社
 
 ## app
 - listen+ 分级英语视频
