@@ -25,6 +25,7 @@ Welcome to the tomzcn.github.io wiki!
 - phaser.io js 2d game engine. is good.
 - 湛庐 一个经管出版社
 - koa node框架
+- https://www.zulip.org/ 开源的slash
 
 ## app
 - listen+ 分级英语视频
