@@ -26,6 +26,7 @@ Welcome to the tomzcn.github.io wiki!
 - 湛庐 一个经管出版社
 - koa node框架
 - https://www.zulip.org/ 开源的slash
+- https://github.com/RocketChat/Rocket.Chat slash like software
 
 ## app
 - listen+ 分级英语视频
