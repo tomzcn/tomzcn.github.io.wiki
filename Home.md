@@ -31,6 +31,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://wekan.io/ 开源高仿trello
 - https://sandstorm.io/ 个人服务集成的开源软件，将服务器软件放到砂箱里。统一登录。
 - http://indiewebcamp.com/site-deaths 收集死亡的网站
+- https://www.manning.com/ 需要掏钱购买，都有pdf版，只有电脑技术的书。
 
 ## app
 - listen+ 分级英语视频
