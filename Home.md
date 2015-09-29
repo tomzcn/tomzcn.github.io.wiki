@@ -26,7 +26,11 @@ Welcome to the tomzcn.github.io wiki!
 - 湛庐 一个经管出版社
 - koa node框架
 - https://www.zulip.org/ 开源的slash
-- https://github.com/RocketChat/Rocket.Chat slash like software
+- https://github.com/RocketChat/Rocket.Chat slash like opensource software
+- http://cn.ethercalc.net/ 多人协作电子表格，开源软件
+- http://wekan.io/ 开源高仿trello
+- https://sandstorm.io/ 个人服务集成的开源软件，将服务器软件放到砂箱里。统一登录。
+- http://indiewebcamp.com/site-deaths 收集死亡的网站
 
 ## app
 - listen+ 分级英语视频
