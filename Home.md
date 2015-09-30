@@ -33,6 +33,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://indiewebcamp.com/site-deaths 收集死亡的网站
 - https://www.manning.com/ 需要掏钱购买，都有pdf版，只有电脑技术的书。
 - http://tushare.org/ 提供股市数据的程序访问
+- http://kalcaddle.com/index.html 开源web上的资源管理器和编辑器。
 
 ## app
 - listen+ 分级英语视频
