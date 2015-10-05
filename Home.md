@@ -35,6 +35,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://tushare.org/ 提供股市数据的程序访问
 - http://kalcaddle.com/index.html 开源web上的资源管理器和编辑器。
 - leanote.com 有树状目录的evernote。
+- peazip.org 打开多种压缩文件的开源软件。
 
 ## app
 - listen+ 分级英语视频
