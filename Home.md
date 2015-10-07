@@ -36,6 +36,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://kalcaddle.com/index.html 开源web上的资源管理器和编辑器。
 - leanote.com 有树状目录的evernote。
 - peazip.org 打开多种压缩文件的开源软件。
+- http://www.qbittorrent.org/ 开源ubittorrent替代
 
 ## app
 - listen+ 分级英语视频
