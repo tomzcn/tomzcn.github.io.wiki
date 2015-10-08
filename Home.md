@@ -37,6 +37,7 @@ Welcome to the tomzcn.github.io wiki!
 - leanote.com 有树状目录的evernote。
 - peazip.org 打开多种压缩文件的开源软件。
 - http://www.qbittorrent.org/ 开源ubittorrent替代
+- 科技相对论 不错的科技视频节目
 
 ## app
 - listen+ 分级英语视频
