@@ -56,6 +56,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://www.ifanr.com/559981 模块化家具
 - http://blog.jobbole.com/92021/ 10 种机器学习算法的要点（附 Python 和 R 代码）
 - http://savedelete.com/software/cad-software/183192/ free cad software
+- http://www.open-open.com/news/view/6267b4 介绍clojurescript现状
 
 ### 新闻
 
