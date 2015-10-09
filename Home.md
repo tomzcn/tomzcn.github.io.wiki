@@ -22,7 +22,6 @@ Welcome to the tomzcn.github.io wiki!
 - opencom.cn 付少量费用，定制app，提供各种付费插件。
 - carbonite 在线备份的领先者。
 - metakit 多种数据库，在一个文本文件中。
-- phaser.io js 2d game engine. is good.
 - 湛庐 一个经管出版社
 - koa node框架
 - https://www.zulip.org/ 开源的slash
@@ -45,6 +44,9 @@ Welcome to the tomzcn.github.io wiki!
 
 ## 在线工具
 - http://sketchboard.io/ 在线无限大的白板，有脑图、uml等功能。
+
+## js游戏引擎
+- phaser.io 文档好的简单游戏引擎。
 
 ## 文章
 
