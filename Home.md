@@ -38,6 +38,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://www.qbittorrent.org/ 开源ubittorrent替代
 - 科技相对论 不错的科技视频节目
 - elm js平台的函数编程语言，操作虚拟dom。
+- hubot github用这个聊天机器人来进行各种操作。
 
 ## app
 - listen+ 分级英语视频
