@@ -47,6 +47,7 @@ Welcome to the tomzcn.github.io wiki!
 ## 在线工具
 - http://sketchboard.io/ 在线无限大的白板，有脑图、uml等功能。
 - http://notepadcalculator.com/ online computer paper
+- http://www.cadwolf.com/ web 计算书，还没发布。
 
 ## js相关
 - phaser.io 文档好的简单游戏引擎。
