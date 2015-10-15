@@ -63,6 +63,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://savedelete.com/software/cad-software/183192/ free cad software
 - http://www.open-open.com/news/view/6267b4 介绍clojurescript现状
 - http://blog.jobbole.com/92272/ 美术能力
+- http://www.infoq.com/cn/articles/ipfs 分布式web
 
 ### 新闻
 
