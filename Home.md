@@ -40,6 +40,7 @@ Welcome to the tomzcn.github.io wiki!
 - elm js平台的函数编程语言，操作虚拟dom。
 - hubot github用这个聊天机器人来进行各种操作。
 - errbot python的机器人
+- http://www.pythontutor.com/index.html 显示python程序的计算过程。
 
 ## app
 - listen+ 分级英语视频
