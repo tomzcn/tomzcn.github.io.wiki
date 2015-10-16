@@ -41,6 +41,7 @@ Welcome to the tomzcn.github.io wiki!
 - hubot github用这个聊天机器人来进行各种操作。
 - errbot python的机器人
 - http://www.pythontutor.com/index.html 显示python程序的计算过程。
+- www.knewbi.com 知趣 海外创意代购
 
 ## app
 - listen+ 分级英语视频
