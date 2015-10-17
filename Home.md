@@ -42,6 +42,7 @@ Welcome to the tomzcn.github.io wiki!
 - errbot python的机器人
 - http://www.pythontutor.com/index.html 显示python程序的计算过程。
 - www.knewbi.com 知趣 海外创意代购
+- apachekafka 将unix的pipe思想用于分布式数据库。
 
 ## app
 - listen+ 分级英语视频
