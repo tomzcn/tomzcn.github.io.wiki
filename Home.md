@@ -66,6 +66,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://blog.jobbole.com/92272/ 美术能力
 - http://www.infoq.com/cn/articles/ipfs 分布式web
 - http://www.csdn.net/article/2015-10-11/2825881 unikernel 无核化 不需要操作系统，只有应用程序，占更小空间。
+- http://www.williamlong.info/archives/4385.html 修改sim卡pin号，来保证手机安全
 
 ### 新闻
 
