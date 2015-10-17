@@ -76,3 +76,7 @@ Welcome to the tomzcn.github.io wiki!
 - jquery和dojo基金会合并
 - 美国远程办公人数占职工总数48%。
 
+
+## 传记
+
+- http://zhuanlan.zhihu.com/bigertech/20256933 马斯克介绍
