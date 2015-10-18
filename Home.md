@@ -44,6 +44,7 @@ Welcome to the tomzcn.github.io wiki!
 - www.knewbi.com 知趣 海外创意代购
 - apachekafka 将unix的pipe思想用于分布式数据库。
 - https://github.com/xsank/webssh based by tornado
+- https://jsfiddle.net online edit html and js
 
 ## app
 - listen+ 分级英语视频
