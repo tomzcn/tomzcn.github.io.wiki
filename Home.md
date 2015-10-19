@@ -74,6 +74,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://www.williamlong.info/archives/4385.html 修改sim卡pin号，来保证手机安全
 - http://annatarhe.github.io/ meteor tutorial
 - https://automatetheboringstuff.com/ 用python自动化任务
+- http://mp.weixin.qq.com/s?__biz=MzAxODYzNjY5Ng==&mid=208038141&idx=1&sn=3958ff8f0c5cfa860293584af322451f&scene=21#wechat_redirect 用app，孩子自己学英语
 
 ### 新闻
 
