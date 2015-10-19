@@ -46,6 +46,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://github.com/xsank/webssh based by tornado
 - https://jsfiddle.net online edit html and js
 - http://www.w3schools.com/ learn html css js
+- http://surge.run/manual/ ios不越狱翻墙
 
 ## app
 - listen+ 分级英语视频
