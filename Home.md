@@ -47,6 +47,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://jsfiddle.net online edit html and js
 - http://www.w3schools.com/ learn html css js
 - http://surge.run/manual/ ios不越狱翻墙
+- http://www.knewbi.com/ 知趣网，极客海淘
 
 ## app
 - listen+ 分级英语视频
