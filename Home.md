@@ -49,6 +49,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://surge.run/manual/ ios不越狱翻墙
 - http://www.knewbi.com/ 知趣网，极客海淘
 - https://github.com/gaearon/react-transform-boilerplate 类似lighttable的随时得到结果的程序编辑，是针对js的。
+- hyper.sh 兼容docker，比docker安全。
 
 ## app
 - listen+ 分级英语视频
