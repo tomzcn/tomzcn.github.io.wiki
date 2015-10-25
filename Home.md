@@ -51,6 +51,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://github.com/gaearon/react-transform-boilerplate 类似lighttable的随时得到结果的程序编辑，是针对js的。
 - hyper.sh 兼容docker，比docker安全。
 - http://racket.tchen.me racket 书
+- http://www.cimiworld.com/html/home.jsp 关键词创建聊天室
 
 ## app
 - listen+ 分级英语视频
