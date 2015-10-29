@@ -53,6 +53,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://racket.tchen.me racket 书
 - http://www.cimiworld.com/html/home.jsp 关键词创建聊天室
 - 赢了网 律师中介
+- smallbasic 微软的教学语言，和其它教学语言的区别是，它是文本编程的，而不是拖动编程。
 
 ## app
 - listen+ 分级英语视频
