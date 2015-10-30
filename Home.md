@@ -34,3 +34,7 @@ Welcome to the tomzcn.github.io wiki!
 ## 传记
 
 - http://zhuanlan.zhihu.com/bigertech/20256933 马斯克介绍
+
+## 视频
+
+- http://i.youku.com/u/UMzE0ODAzNzQ2MA== 游戏专栏
