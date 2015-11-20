@@ -7,6 +7,7 @@ Welcome to the tomzcn.github.io wiki!
 - https://www.manning.com/ 需要掏钱购买，都有pdf版，只有电脑技术的书。
 - 科技相对论 不错的科技视频节目
 - 预印本网站（arXiv.org）
+- 以太坊（Ethereum） 区块链的底层技术。
 
 ## 文章
 
