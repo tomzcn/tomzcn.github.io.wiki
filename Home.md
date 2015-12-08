@@ -29,6 +29,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://www.tmtpost.com/1451216.html 知识分享正告别免费时代
 - http://36kr.com/p/5039251.html 虚拟现实的最全解释
 - http://blog.jobbole.com/67616/ 机器学习入门文章
+- http://blog.jobbole.com/95737/ 儿童编程
 
 ### 新闻
 
