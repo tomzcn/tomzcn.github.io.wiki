@@ -31,6 +31,7 @@ Welcome to the tomzcn.github.io wiki!
 - http://blog.jobbole.com/67616/ 机器学习入门文章
 - http://blog.jobbole.com/95737/ 儿童编程
 - http://blog.jobbole.com/93554/ 编程语言的程序员的数量
+- http://draketo.de/proj/py2guile/ python to scheme
 
 ### 新闻
 
