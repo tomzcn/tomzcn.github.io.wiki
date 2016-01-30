@@ -32,6 +32,8 @@ Welcome to the tomzcn.github.io wiki!
 - http://blog.jobbole.com/95737/ 儿童编程
 - http://blog.jobbole.com/93554/ 编程语言的程序员的数量
 - http://draketo.de/proj/py2guile/ python to scheme
+- http://weibo.com/5627773110/DbzbDiHH9 网易山寨商品
+
 
 ### 新闻
 
